@@ -146,6 +146,8 @@ details p{margin:0 0 24px;color:var(--mu);max-width:44em}
 /* v1.1 look: stars, lantern, framed screens */
 .sky{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .sky i{position:absolute;display:block;width:var(--s);height:var(--s);background:var(--c,#f6de9f);opacity:var(--o);animation:tw var(--d) ease-in-out var(--l) infinite;border-radius:50%}
+.sky{contain:layout paint}
+.sky.off i{animation-play-state:paused}
 .sky i.sp{border-radius:0;clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%);box-shadow:none;filter:drop-shadow(0 0 4px rgba(246,222,159,.6))}
 @keyframes tw{0%,100%{opacity:var(--o);transform:scale(1)}50%{opacity:calc(var(--o)*.25);transform:scale(.7)}}
 .hero>.wrap,.scr>.wrap,.fin>.wrap,.nw>.wrap{position:relative;z-index:1}
@@ -186,7 +188,6 @@ details p{margin:0 0 24px;color:var(--mu);max-width:44em}
  <p class="sal" aria-hidden="true">اللهم صلّ وسلّم على نبينا محمد ﷺ</p>
  <div class="hg">
   <div class="copy">
-   <p class="pill"><span data-l="ar">الإصدار 1.1 · تصميم جديد</span><span data-l="en">Version 1.1 · A new look</span></p>
    <h1><span data-l="ar">كل قرش يقرّبك من هدفك</span><span data-l="en">Every coin brings you closer to your goal</span></h1>
    <p class="lead"><span data-l="ar">حصّالة ذكية تعمل دون إنترنت ودون حساب. بياناتك تبقى على جهازك وحده.</span><span data-l="en">A smart piggy bank that works offline, with no account. Your data stays on your device.</span></p>
    <div class="acts"><a class="btn gold" href="https://play.google.com/store/apps/details?id=com.hassalaty.app" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="currentColor" stroke="none"/></svg><span data-l="ar">حمّله من Google Play</span><span data-l="en">Get it on Google Play</span></a><a class="btn ghost" href="#screens"><span data-l="ar">شاهد التطبيق</span><span data-l="en">See the app</span></a></div>
@@ -202,7 +203,7 @@ details p{margin:0 0 24px;color:var(--mu);max-width:44em}
 </div></section>
 
 <section class="sec nw" id="new"><div class="wrap">
- <div class="fh"><h2><span data-l="ar">الجديد في الإصدار 1.1</span><span data-l="en">What is new in version 1.1</span></h2><p class="sub"><span data-l="ar">مظهر أرقى وتفاصيل أكثر واقعية في كل شاشة.</span><span data-l="en">A more refined look, with more realistic detail on every screen.</span></p></div>
+ <div class="fh"><h2><span data-l="ar">الجديد في حصّالتي</span><span data-l="en">What is new in Hassalaty</span></h2><p class="sub"><span data-l="ar">مظهر أرقى وتفاصيل أكثر واقعية في كل شاشة.</span><span data-l="en">A more refined look, with more realistic detail on every screen.</span></p></div>
  <div class="feats"><div class="f"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.5h6M12 2.5V5M8 8l1.2-3h5.6L16 8M6.5 8h11l-1 11h-9zM9.5 19v2h5v-2"/><path d="M12 11.5v3"/></svg></span><div><h3><span data-l="ar">فانوس ثلاثي الأبعاد</span><span data-l="en">A 3D lantern</span></h3><p><span data-l="ar">تضيء شمعته وتتراكم العملات داخله كلما كبرت مدّخراتك.</span><span data-l="en">Its candle glows and coins pile up inside as your savings grow.</span></p></div></div><div class="f"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14" r="6"/><path d="M9 3h6l-1.5 5h-3zM12 11.5v5M9.5 14h5"/></svg></span><div><h3><span data-l="ar">أوسمة وميداليات</span><span data-l="en">Medals</span></h3><p><span data-l="ar">ميداليات برونزية وفضية وذهبية لإنجازاتك، واحتفال بعملات ذهبية عند بلوغ الهدف.</span><span data-l="en">Bronze, silver and gold medals for your achievements, and a gold coin celebration when you reach a goal.</span></p></div></div><div class="f"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5z"/></svg></span><div><h3><span data-l="ar">ركن الدين وزينة رمضان</span><span data-l="en">Faith corner and Ramadan decor</span></h3><p><span data-l="ar">أذكار ومسبحة وزكاة وصدقة وتذكيرات، مع زينة خاصة تظهر في شهر رمضان فقط.</span><span data-l="en">Adhkar, tasbih, zakat, charity and reminders, with special decorations that appear only in Ramadan.</span></p></div></div><div class="f"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-7.95A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5z"/><path d="m9.5 13.5 2.5-2.5 2.5 2.5M12 11v6"/></svg></span><div><h3><span data-l="ar">نسخ احتياطي أسهل</span><span data-l="en">Easier backup</span></h3><p><span data-l="ar">يعيد النسخ على Google Drive استخدام الحساب المربوط دون أن يطلب منك اختياره في كل مرة.</span><span data-l="en">Google Drive backup re-uses the linked account instead of asking you to choose it every time.</span></p></div></div></div>
 </div></section>
 
@@ -278,7 +279,7 @@ meta(h.lang);var b=document.getElementById('lg');if(b)b.addEventListener('click'
  function sky(el,n,seed){var r=rnd(seed),c=document.createElement('div');c.className='sky';c.setAttribute('aria-hidden','true');
   for(var i=0;i<n;i++){var e=document.createElement('i'),sp=r()<.28,s=sp?8+r()*14:1.5+r()*2.2;
    e.className=sp?'sp':'';e.style.cssText='left:'+(r()*100).toFixed(1)+'%;top:'+(r()*100).toFixed(1)+'%;--s:'+s.toFixed(1)+'px;--o:'+(.35+r()*.6).toFixed(2)+';--d:'+(2.6+r()*4.2).toFixed(1)+'s;--l:-'+(r()*6).toFixed(1)+'s'+(r()<.15?';--c:#fff':'');c.appendChild(e)}
-  el.insertBefore(c,el.firstChild)}
+  el.insertBefore(c,el.firstChild);if('IntersectionObserver' in window){c.classList.add('off');new IntersectionObserver(function(es){es.forEach(function(x){c.classList.toggle('off',!x.isIntersecting)})},{rootMargin:'120px'}).observe(el)}}
  sky(document.getElementById('top'),46,7);var sc=document.getElementById('screens'),fn=document.querySelector('.fin'),nw=document.getElementById('new');
  if(sc)sky(sc,30,21);if(fn)sky(fn,26,33);if(nw)sky(nw,22,45);
  var lw=document.getElementById('lw');
